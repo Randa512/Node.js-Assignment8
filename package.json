@@ -1,0 +1,19 @@
+{
+  "name": "mongodb_assignment08",
+  "version": "1.0.0",
+  "main": "./src/main.js",
+  "type": "module",
+  "scripts": {
+    "start:dev": "cross-env NODE_ENV=development node --watch-path=. ./src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1"
+  }
+}
